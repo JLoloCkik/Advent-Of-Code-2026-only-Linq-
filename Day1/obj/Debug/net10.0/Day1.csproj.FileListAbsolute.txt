@@ -1,0 +1,15 @@
+/home/jlolo/Developer/c#-12/AOC2026/Day1/bin/Debug/net10.0/Day1
+/home/jlolo/Developer/c#-12/AOC2026/Day1/bin/Debug/net10.0/Day1.deps.json
+/home/jlolo/Developer/c#-12/AOC2026/Day1/bin/Debug/net10.0/Day1.runtimeconfig.json
+/home/jlolo/Developer/c#-12/AOC2026/Day1/bin/Debug/net10.0/Day1.dll
+/home/jlolo/Developer/c#-12/AOC2026/Day1/bin/Debug/net10.0/Day1.pdb
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.GeneratedMSBuildEditorConfig.editorconfig
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.AssemblyInfoInputs.cache
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.AssemblyInfo.cs
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.csproj.CoreCompileInputs.cache
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.sourcelink.json
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.dll
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/refint/Day1.dll
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.pdb
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/Day1.genruntimeconfig.cache
+/home/jlolo/Developer/c#-12/AOC2026/Day1/obj/Debug/net10.0/ref/Day1.dll
